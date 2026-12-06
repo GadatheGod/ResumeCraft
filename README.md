@@ -1,3 +1,7 @@
+<div align="center">
+<img src="assets/banner.svg" alt="ResumeCraft — a fan of resume templates spreading out" width="100%"/>
+</div>
+
 # ResumeCraft
 
 **25 Professional Resume Templates — All Free, All Editable**
